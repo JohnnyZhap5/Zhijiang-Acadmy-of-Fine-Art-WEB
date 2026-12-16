@@ -22,8 +22,8 @@
 
   if (!svg || !blobContainer) return;
 
-  /* 整体放大，让主体在宽屏上更饱满；内容仍在 viewBox 内不越界 */
-  scene.setAttribute('transform', 'translate(400 300) scale(1.14) translate(-400 -300)');
+  /* 整体放大并略微下移，让主体在宽屏上更饱满，同时与导航栏留出呼吸空间 */
+  scene.setAttribute('transform', 'translate(400 300) scale(1.14) translate(-400 -300) translate(0 30)');
 
   function make(tag, attrs, parent) {
     var el = document.createElementNS(NS, tag);

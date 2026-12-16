@@ -64,9 +64,14 @@ body {
 
 /* ---------- 动画舞台 ---------- */
 #quat {
+    /* 让动画舞台从固定导航栏下方开始：navbar 的 backdrop-filter 会在自身
+       矩形边界处把身后的内容模糊压暗，否则能量团顶部会出现一条平直截断线 */
+    --header-h: 64px;
     position: relative;
+    box-sizing: border-box;
     width: 100%;
     height: 100vh;
+    padding-top: var(--header-h);
     min-height: 520px;
     overflow: hidden;
     background: #04040f;
@@ -131,7 +136,7 @@ body {
 @media (max-width: 767px) {
     .navbar .logo-image img { height: 34px; }
     .navbar .navbar-brand { font-size: 0.9rem; gap: 0.5rem; }
-    #quat { height: 78vh; min-height: 460px; }
+    #quat { --header-h: 56px; height: 78vh; min-height: 460px; }
     .qw-caption { font-size: 0.65rem; letter-spacing: 0.28em; }
     .qw-sub { font-size: 0.66rem; letter-spacing: 0.16em; }
 }
