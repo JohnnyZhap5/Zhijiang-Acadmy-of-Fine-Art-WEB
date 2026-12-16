@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>学生入口 · 枝江美术学院 Zhijiang Academy of Fine Arts</title>
+    <meta name="description" content="枝江美术学院学生入口占位页，说明栏目定位与站点已上线内容。" />
+    <link rel="icon" type="image/png" href="../ZAFALOGO.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&amp;display=swap" rel="stylesheet" />
+    <link href="../API/zafa.css" rel="stylesheet" />
+    <link href="../API/portal.css" rel="stylesheet" />
+</head>
+
+<body class="w-screen overflow-x-hidden">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <header class="site-header">
+        <div class="wrap">
+            <div class="navbar glass">
+                <a href="../" class="brand" aria-label="返回枝江美术学院首页">
+                    <img src="../ZAFALOGO.png" alt="ZAFA Logo" />
+                    <span class="brand-name">学生入口 Current Students</span>
+                </a>
+                <nav class="portal-nav ml-auto" aria-label="入口导航">
+                    <a href="../">学院首页</a>
+                    <a href="../Admission/">招生就业网</a>
+                    <a href="../current-student/" class="current">学生入口</a>
+                    <a href="../Authentication/">教职员工入口</a>
+                    <a href="../lib/">图书馆</a>
+                </nav>
+                <button class="burger" onclick="togglenav()" aria-label="展开菜单"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"/></svg></button>
+            </div>
+            <div id="mobi-nav" class="glass mt-2">
+                <nav aria-label="移动端导航">
+                    <a href="../">学院首页</a>
+                    <a href="../Admission/">招生就业网</a>
+                    <a href="../current-student/">学生入口</a>
+                    <a href="../Authentication/">教职员工入口</a>
+                    <a href="../lib/">图书馆</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="block">
+            <div class="wrap">
+                <div class="portal-hero glass card">
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <span class="eyebrow">Current Students</span>
+                        <span class="status-tag">站点演示占位页</span>
+                    </div>
+                    <h1>学生入口</h1>
+                    <p class="lead">在校学生访问校内服务的统一入口。仓库中原本没有这个页面，这里用占位页补上，不接入任何教务或身份系统。</p>
+                    <div class="portal-actions">
+                        <a href="../" class="btn btn-ghost">返回学院首页</a>
+                        <a href="../Admission/" class="btn btn-primary">招生就业网</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="wrap">
+                <div class="glass card">
+                    <span class="eyebrow">About this section</span>
+                    <h2 class="section-title mt-2 mb-2">栏目说明</h2>
+                    <p class="muted text-sm">「学生入口」在原站被放在快捷导航里，对应的 index.html 并未随源码一起提交，这里补上。</p>
+                    <div class="portal-grid">
+                        <div class="portal-item glass glass-hover">
+                            <span class="eyebrow">Purpose</span>
+                            <h3>这个入口做什么（示意）</h3>
+                            <p>在校学生访问校内信息与服务的统一入口；本页不列出具体系统名称。</p>
+                        </div>
+                        <div class="portal-item glass glass-hover">
+                            <span class="eyebrow">Status</span>
+                            <h3>尚未接入的部分</h3>
+                            <p>站点演示占位页，没有登录、选课或成绩相关的功能与数据。</p>
+                        </div>
+                        <div class="portal-item glass glass-hover">
+                            <span class="eyebrow">Instead</span>
+                            <h3>换个方向</h3>
+                            <p>招生与课程信息在招生就业网，展览内容在量子虫洞，均可直接访问。</p>
+                        </div>
+                    </div>
+                    <p class="portal-note">本页不模拟任何登录流程，也不收集姓名、学号一类的个人信息。</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="block">
+            <div class="wrap">
+                <div class="glass card">
+                    <span class="eyebrow">Explore</span>
+                    <h2 class="section-title mt-2 mb-2">站点已上线页面</h2>
+                    <p class="muted text-sm">以下链接均指向本站点内已发布的页面与资料。</p>
+                    <div class="portal-links">
+                        <a href="../">学院首页</a>
+                        <a href="../Admission/">招生就业网</a>
+                        <a href="../quantum-wormholes/">量子虫洞</a>
+                        <a href="../FlappyCherry/">FlappyCherry</a>
+                        <a href="../枝江美术学院2022本科课程指南ZAFA_Bachelor_Course_Guide_2022_CN.pdf" target="_blank" rel="noopener">本科课程指南 PDF</a>
+                        <a href="../Authentication/">教职员工入口</a>
+                        <a href="../lib/">图书馆</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="glass card">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <a href="../" class="brand">
+                        <img src="../ZAFALOGO.png" alt="ZAFA Logo" />
+                        <span class="brand-name">枝江美术学院<br>Zhijiang Academy of Fine Arts</span>
+                    </a>
+                    <a href="../" class="btn btn-ghost">返回学院首页</a>
+                </div>
+                <div class="divider"></div>
+                <div class="footer-bottom">
+                    <p>Copyleft (ɔ) 2022 Zhijiang Academy of Fine Arts. Since 2021</p>
+                    <p>声明：本院校为架空元宇宙的枝江高校，在现实生活中并不存在，大家笑一下就好</p>
+                    <p class="mt-1">本页为导航占位页，不代表实际业务系统。</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function togglenav() {
+            var el = document.getElementById('mobi-nav');
+            el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+        }
+        document.querySelectorAll('#mobi-nav a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                document.getElementById('mobi-nav').style.display = 'none';
+            });
+        });
+    </script>
+</body>
+
+</html>
