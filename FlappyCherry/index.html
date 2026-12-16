@@ -25,9 +25,28 @@
     </div>
     <div class="hud" id="hud-right">
         <a href="legacy.html">原版 WebGL</a>
+        <button id="sound" type="button">音效 开</button>
         <button id="fullscreen" type="button">全屏</button>
     </div>
     <div id="rotate-tip">横屏游玩体验更佳</div>
+
+    <!-- 原版 iOS 构建的 4 个 AudioClip：BGM / FlayWingsSnd / GapSound / GameOverSnd -->
+    <audio id="snd-bgm" loop preload="auto">
+        <source src="h5/audio/bgm.ogg" type="audio/ogg">
+        <source src="h5/audio/bgm.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="snd-wing" preload="auto">
+        <source src="h5/audio/wing.ogg" type="audio/ogg">
+        <source src="h5/audio/wing.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="snd-gap" preload="auto">
+        <source src="h5/audio/gap.ogg" type="audio/ogg">
+        <source src="h5/audio/gap.mp3" type="audio/mpeg">
+    </audio>
+    <audio id="snd-over" preload="auto">
+        <source src="h5/audio/over.ogg" type="audio/ogg">
+        <source src="h5/audio/over.mp3" type="audio/mpeg">
+    </audio>
 
     <script src="h5/game.js"></script>
 </body>

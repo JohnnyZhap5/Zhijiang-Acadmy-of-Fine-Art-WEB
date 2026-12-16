@@ -20,6 +20,33 @@
     var bird = { y: H / 2, vy: 0, frame: 0, anim: 0 };
     var scroll = 0, last = 0;
 
+    // 原版 4 个 AudioClip：BGM / FlayWingsSnd / GapSound / GameOverSnd
+    var snd = {
+        bgm: document.getElementById('snd-bgm'),
+        wing: document.getElementById('snd-wing'),
+        gap: document.getElementById('snd-gap'),
+        over: document.getElementById('snd-over')
+    };
+    var muted = false;
+    snd.bgm.volume = 0.5;
+
+    function play(a) {
+        if (muted) return;
+        try {
+            a.currentTime = 0;
+            var p = a.play();
+            if (p && p.catch) p.catch(function () { });
+        } catch (e) { }
+    }
+
+    function startBgm() {
+        if (muted) return;
+        try {
+            var p = snd.bgm.play();
+            if (p && p.catch) p.catch(function () { });
+        } catch (e) { }
+    }
+
     try { best = parseInt(localStorage.getItem('flappycherry-best') || '0', 10) || 0; } catch (e) { }
 
     function load(src) {
@@ -56,12 +83,18 @@
     }
 
     function flap() {
-        if (state === 'playing') { bird.vy = FLAP; return; }
-        if (state === 'ready' || state === 'over') { reset(); state = 'playing'; bird.vy = FLAP; }
+        if (state === 'ready' || state === 'over') {
+            reset(); state = 'playing'; bird.vy = FLAP;
+            // 原工程 BGM 为 playOnAwake，浏览器需首次交互后才能起播
+            startBgm();
+        } else if (state === 'playing') bird.vy = FLAP;
+        play(snd.wing);
     }
 
     function die() {
         state = 'over';
+        try { snd.bgm.pause(); snd.bgm.currentTime = 0; } catch (e) { }
+        play(snd.over);
         if (score > best) {
             best = score;
             try { localStorage.setItem('flappycherry-best', String(best)); } catch (e) { }
@@ -90,7 +123,7 @@
 
         for (var i = 0; i < pillars.length; i++) {
             var p = pillars[i];
-            if (!p.scored && p.x + PILLAR_W < BIRD_X) { p.scored = true; score++; }
+            if (!p.scored && p.x + PILLAR_W < BIRD_X) { p.scored = true; score++; play(snd.gap); }
             var gapTop = p.gapY - GAP / 2, gapBottom = p.gapY + GAP / 2;
             if (BIRD_X + BIRD_W / 2 > p.x && BIRD_X - BIRD_W / 2 < p.x + PILLAR_W) {
                 if (top < gapTop || bottom > gapBottom) { die(); return; }
@@ -224,6 +257,12 @@
         if (e.code === 'Space' || e.code === 'ArrowUp' || e.code === 'Enter') { e.preventDefault(); flap(); }
     });
     window.addEventListener('resize', resize);
+    document.getElementById('sound').addEventListener('click', function (e) {
+        muted = !muted;
+        Object.keys(snd).forEach(function (k) { snd[k].muted = muted; });
+        e.currentTarget.textContent = muted ? '音效 关' : '音效 开';
+        if (!muted && state === 'playing') startBgm();
+    });
     document.getElementById('fullscreen').addEventListener('click', function () {
         if (document.fullscreenElement) document.exitFullscreen();
         else document.documentElement.requestFullscreen && document.documentElement.requestFullscreen();
