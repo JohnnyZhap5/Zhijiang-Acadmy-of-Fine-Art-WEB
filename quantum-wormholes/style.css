@@ -75,6 +75,9 @@ body {
     min-height: 520px;
     overflow: hidden;
     background: #04040f;
+    cursor: crosshair;
+    /* 保留纵向滚动以便访问页脚，同时允许指针移动事件 */
+    touch-action: pan-y;
 }
 
 #quat::after {
