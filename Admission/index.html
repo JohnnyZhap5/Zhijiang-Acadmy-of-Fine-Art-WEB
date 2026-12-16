@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>招生就业网 · 枝江美术学院 Zhijiang Academy of Fine Arts</title>
+    <meta name="description" content="枝江美术学院招生就业网：本科课程与学院专业、高考与艺考招生要求、中外合作办学申请流程、就业与行业合作、招生资料下载。" />
+    <link rel="icon" type="image/png" href="../ZAFALOGO.png" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Saira&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&amp;display=swap" rel="stylesheet" />
+    <link href="../API/zafa.css" rel="stylesheet" />
+    <link href="admission.css" rel="stylesheet" />
+</head>
+
+<body class="w-screen overflow-x-hidden">
+    <div class="aurora" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+    <header class="site-header">
+        <div class="wrap">
+            <div class="navbar glass">
+                <a href="../" class="brand" aria-label="返回枝江美术学院首页">
+                    <img src="../ZAFALOGO.png" alt="ZAFA Logo" />
+                    <span class="brand-name">枝江美术学院<br>招生就业网 Admission &amp; Career</span>
+                </a>
+                <nav class="subnav ml-auto" aria-label="招生就业网导航">
+                    <a href="../">学院首页</a>
+                    <a href="#programs">本科课程</a>
+                    <a href="#exam">高考与艺考</a>
+                    <a href="#global">合作办学</a>
+                    <a href="#career">就业发展</a>
+                    <a href="#downloads">资料下载</a>
+                </nav>
+                <button class="burger" onclick="togglenav()" aria-label="展开菜单">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 448 512" fill="currentColor" aria-hidden="true"><path d="M16 132h416c8.837 0 16-7.163 16-16V76c0-8.837-7.163-16-16-16H16C7.163 60 0 67.163 0 76v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16zm0 160h416c8.837 0 16-7.163 16-16v-40c0-8.837-7.163-16-16-16H16c-8.837 0-16 7.163-16 16v40c0 8.837 7.163 16 16 16z"/></svg>
+                </button>
+            </div>
+            <div id="mobi-nav" class="glass mt-2">
+                <nav aria-label="移动端导航">
+                    <a href="../">学院首页</a>
+                    <a href="#programs">本科课程</a>
+                    <a href="#exam">高考与艺考</a>
+                    <a href="#global">合作办学</a>
+                    <a href="#career">就业发展</a>
+                    <a href="#downloads">资料下载</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- 数据与事实来源：《枝江美术学院2022本科课程指南》第2页 -->
+        <section class="block">
+            <div class="wrap">
+                <div class="hero glass">
+                    <div class="hero-inner">
+                        <div>
+                            <span class="eyebrow">Admission &amp; Career · 2022</span>
+                            <h1>招生就业网<br>成为下一位未来设计者</h1>
+                            <p class="lead">枝江美术学院致力于培养学生的多样化和创造性，通过设计、实践、创新与教学塑造当代世界。2022 年，期待与各位"未来设计者，设计探索者"一起，探索美学和设计的极限。</p>
+                            <div class="hero-actions">
+                                <a href="#exam" class="btn btn-primary">查看招生要求</a>
+                                <a href="../枝江美术学院2022本科课程指南ZAFA_Bachelor_Course_Guide_2022_CN.pdf" target="_blank" rel="noopener" class="btn btn-ghost">下载本科课程指南</a>
+                            </div>
+                        </div>
+                        <div class="contact-lines">
+                            <div class="stat-grid" style="grid-template-columns:repeat(2,1fr);margin-top:0">
+                                <div class="stat"><b>6 所</b><span>学院招生<br>美术 / 设计 / 建筑 / 实验艺术 / 人文 / 艺术管理与教育</span></div>
+                                <div class="stat"><b>第 16 位</b><span>QS 全球艺术设计学科排名（2021）</span></div>
+                                <div class="stat"><b>全球第 65 位</b><span>2020 QS 毕业生就业率排行，居枝江第 2 位</span></div>
+                                <div class="stat"><b>50+ 所</b><span>与世界各地院校签订交换项目</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 来源：课程指南第14–23页 各学院招生信息 -->
+        <section id="programs" class="block">
+            <div class="wrap">
+                <div class="glass card">
+                    <span class="eyebrow">Undergraduate Programs</span>
+                    <h2 class="section-title mt-2 mb-2">本科课程与学院专业</h2>
+                    <p class="muted text-sm mb-6">以下为 2022 学年本科课程指南所列主要专业方向，学制除标注"副学士 2 年"外均为 4 年；中外合作办学专业方向详见课程指南。</p>
+                    <div class="college-grid">
+                        <div class="college glass glass-hover">
+                            <span class="eyebrow">School of Fine Arts</span>
+                            <h3>美术学院</h3>
+                            <p class="en">Fine and Visual Arts 美术与视觉艺术</p>
+                            <span class="campus-tag">授课校区：大学城校区</span>
+                            <ul class="chips">
+                                <li>美术</li><li>中国画</li><li>油画</li><li>版画</li>
+                                <li>雕塑</li><li>摄影</li><li>美术学</li><li>副学士：美术（2 年）</li>
+                            </ul>
+                            <p class="note">工作室课程由在当地和国际上展出的实践艺术家授课，作品可在校内五个公共画廊和展览空间展出。</p>
+                        </div>
+                        <div class="college glass glass-hover">
+                            <span class="eyebrow">School of Design</span>
+                            <h3>设计学院</h3>
+                            <p class="en">Graphic / Fashion / Industrial Design</p>
+                            <span class="campus-tag">授课校区：枝江城区校区</span>
+                            <ul class="chips">
+                                <li>平面设计</li><li>视觉传达设计</li><li>时尚设计</li>
+                                <li>服装与纺织品设计</li><li>工业设计</li><li>副学士：平面设计 / 视觉传达（2 年）</li>
+                            </ul>
+                            <p class="note">与 Adobe 等行业领先企业合作，通过真实客户项目与行业导师积累设计经验。</p>
+                        </div>
+                        <div class="college glass glass-hover">
+                            <span class="eyebrow">School of Architecture</span>
+                            <h3>建筑学院</h3>
+                            <p class="en">Architecture / Interior / Landscape / Urban Design</p>
+                            <span class="campus-tag">授课校区：枝江城区校区</span>
+                            <ul class="chips">
+                                <li>建筑设计</li><li>室内设计</li><li>景观建筑设计</li>
+                                <li>城市艺术设计</li><li>副学士：建筑 / 室内 / 景观 / 城市设计（2 年）</li>
+                            </ul>
+                            <p class="note">与世界各地建筑事务所和建筑设计院合作，课程覆盖建筑、室内、景观与城市设计方向。</p>
+                        </div>
+                        <div class="college glass glass-hover">
+                            <span class="eyebrow">Experimental Arts, Animation &amp; Cross-media</span>
+                            <h3>实验艺术、动画与跨媒体学院</h3>
+                            <p class="en">Screen &amp; Media / Animation, Games &amp; Interactive / Experimental Arts</p>
+                            <span class="campus-tag">授课校区：枝江城区校区 &amp; 大学城校区</span>
+                            <ul class="chips">
+                                <li>传媒</li><li>传媒（虚拟主播与虚拟偶像管理）</li>
+                                <li>数字媒体艺术</li><li>数字媒体技术</li><li>影视录音</li>
+                                <li>游戏设计</li><li>交互设计</li><li>动画设计</li>
+                                <li>VR / AR 方向</li><li>副学士：影视与媒体（2 年）</li>
+                            </ul>
+                            <p class="note">以项目实践为导向，探索虚拟现实、增强现实、虚拟主播等未来传播媒介。</p>
+                        </div>
+                        <div class="college glass glass-hover">
+                            <span class="eyebrow">School of Humanities</span>
+                            <h3>人文学院</h3>
+                            <p class="en">Fine Arts &amp; Arts History / Humanities and Social Studies</p>
+                            <span class="campus-tag">授课校区：大学城校区</span>
+                            <ul class="chips">
+                                <li>美术学</li><li>艺术史论</li><li>社会学</li>
+                                <li>社会科学</li><li>传播学</li><li>传播学（公共关系）</li>
+                                <li>副学士：艺术理论（2 年）</li>
+                            </ul>
+                            <p class="note">提供 140 天工作实习的实际经验，向与行业有密切联系的专家学习。</p>
+                        </div>
+                        <div class="college glass glass-hover">
+                            <span class="eyebrow">Arts Management and Education</span>
+                            <h3>艺术管理与教育学院</h3>
+                            <p class="en">Arts Management / Art Education</p>
+                            <span class="campus-tag">授课校区：大学城校区</span>
+                            <ul class="chips">
+                                <li>文化产业管理</li><li>艺术教育</li><li>副学士：艺术管理（2 年）</li>
+                            </ul>
+                            <p class="note">基于项目实践的教育方式，贴合行业发展趋势，持续开展美育模式教学研究。</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 来源：课程指南第12–13页 高考&艺考招生简章与申请导引 -->
+        <section id="exam" class="block">
+            <div class="wrap">
+                <div class="flex flex-wrap lg:flex-nowrap gap-6">
+                    <div class="w-full lg:w-3/5">
+                        <div class="glass card h-full">
+                            <span class="eyebrow">NCEE &amp; Art Admission</span>
+                            <h2 class="section-title mt-2 mb-5">高考与艺考招生要求</h2>
+                            <ul class="check-list">
+                                <li>艺术类考生须在<strong>省艺术统考合格（本科）</strong>的基础上，按照我校校考与省统考的科类对应要求参加艺术校考。</li>
+                                <li>校考分为<strong>线上初试</strong>与<strong>线下复试</strong>两个环节（艺术学、建筑学、艺术史论、艺术设计管理专业除外）。</li>
+                                <li>所有专业均需达到我校各专业在各省的高考文化分数线；艺术类专业实行<strong>文化、艺术成绩双过线</strong>政策。</li>
+                                <li>线上初试成绩仅作为进入复试的资格使用，<strong>不计入复试</strong>。</li>
+                                <li>初试合格考生须关注学校官网，根据通知登录招生系统打印准考证，按时参加复试。</li>
+                                <li>所有专业考试均应使用学校提供的考试用纸规范答卷，<strong>不得使用油画颜料</strong>。</li>
+                            </ul>
+                            <div class="callout warn">课程指南原文记载的现场复试日期为 <strong>2021 年 3 月 20 日</strong>。历年考试安排可能调整，请以招生系统与学校官网发布的最新公告为准。</div>
+                            <p class="mt-4 text-sm">更多招考信息：<span class="doc-link">admission.ZAFA.ac.cn</span></p>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5">
+                        <div class="glass card h-full">
+                            <span class="eyebrow">Pathways</span>
+                            <h2 class="section-title mt-2 mb-4">桥梁课程与预科</h2>
+                            <p class="text-sm muted mb-4">尚未达到高考招生入学要求？预科课程等级等同于高三年级学习，完成高二学业后即可申请；顺利完成预科后，可直接升读枝江美院及枝江高校自治联盟旗下高校的对应大学课程。</p>
+                            <div class="table-wrap">
+                                <table class="glass-table">
+                                    <thead><tr><th>课程名称</th><th>学制</th><th>校区 / 学院</th></tr></thead>
+                                    <tbody>
+                                        <tr><td>预科：设计与建筑</td><td>1 年</td><td>城区校区 · 设计学院</td></tr>
+                                        <tr><td>预科：美术</td><td>1 年</td><td>大学城校区 · 美术学院</td></tr>
+                                        <tr><td>预科：艺术理论</td><td>1 年</td><td>城区校区 · 艺术管理与教育学院</td></tr>
+                                        <tr><td>职业教育：高职</td><td>3 年</td><td>大学城校区 · 职业与继续教育学院</td></tr>
+                                        <tr><td>继续教育：成人大专</td><td>2.5 年</td><td>大学城校区 · 职业与继续教育学院</td></tr>
+                                        <tr><td>继续教育：成人本科</td><td>5 年</td><td>大学城校区 · 职业与继续教育学院</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <p class="mt-4 text-sm">了解更多：<span class="doc-link">pathway.ZAFA.ac.cn</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 来源：课程指南第10–11页 合作办学项目与申请流程 -->
+        <section id="global" class="block">
+            <div class="wrap">
+                <div class="glass card">
+                    <span class="eyebrow">Collaborative Programs</span>
+                    <h2 class="section-title mt-2 mb-2">中外合作办学</h2>
+                    <p class="muted text-sm mb-6" style="max-width:46rem">合作办学项目让学生先在枝江美院完成一部分学位课程，再前往合作海外院校学习；毕业生将获得由合作海外院校和枝江美院分别颁发的两个文凭。</p>
+                    <div class="college-grid" style="grid-template-columns:1fr">
+                        <div>
+                            <h3 class="text-base font-medium mb-3">合作院校</h3>
+                            <ul class="chips">
+                                <li>皇家墨尔本理工大学（澳）</li><li>新南威尔士大学（澳）</li>
+                                <li>美国艺术中心设计学院</li><li>加州大学洛杉矶分校（美）</li>
+                                <li>皇家艺术学院（英）</li><li>伦敦艺术大学（英）</li>
+                                <li>新加坡南洋理工大学</li><li>金日成综合大学（朝）</li>
+                                <li>枝江大学墨尔本校区</li>
+                            </ul>
+                            <p class="note mt-3 text-sm muted">更多合作院校与海外校区信息：zjheunion.edu.cn/zafaglobal</p>
+                        </div>
+                    </div>
+                    <div class="divider"></div>
+                    <h3 class="text-base font-medium mb-4">申请流程</h3>
+                    <div class="steps">
+                        <div class="step"><h4>搜集信息</h4><p>在枝江美院找到理想课程，确认入学要求与课程选择。</p></div>
+                        <div class="step"><h4>准备材料</h4><p>成绩单、作品集或专业素养评估任务、语言能力证明；IB、A-Level 等海外高中课程成绩可选。</p></div>
+                        <div class="step"><h4>提交申请</h4><p>向学校提交申请，预留 10 个工作日审核；如需补充材料，学校将与学生联系。</p></div>
+                        <div class="step"><h4>接受录取</h4><p>成功申请者将收到入学通知函，接受录取后学校邮寄纸质或电子版录取通知书。</p></div>
+                        <div class="step"><h4>报到注册</h4><p>按录取通知书上的入学时间，到对应校区、对应学院报到注册。</p></div>
+                    </div>
+                    <div class="callout">合作办学项目学生在赴合作院校留学前，学校将统一办理对应签证；学生仍需在赴该国前满足签证申请条件（例如学生保险或资产证明等）。</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 来源：课程指南第8–9页 就业与行业合作 -->
+        <section id="career" class="block">
+            <div class="wrap">
+                <div class="glass card">
+                    <span class="eyebrow">Career and Cooperation</span>
+                    <h2 class="section-title mt-2 mb-2">就业与行业合作</h2>
+                    <p class="muted text-sm mb-6" style="max-width:46rem">枝江美术学院与世界各地的业界合作伙伴建立了密切且活跃的联系，许多课程由大学与行业领军人物联合设置。在 2020 年 QS 毕业生就业率排行榜上，枝江美院名列枝江第 2 位、世界第 65 位。</p>
+                    <div class="career-grid">
+                        <div class="career-item glass glass-hover">
+                            <span class="eyebrow">Work Integrated Learning</span>
+                            <h3>实践性学习体验</h3>
+                            <p>理论学习与实践工作融为一体，实践机会包括与各类机构开展的合作性项目、实习岗位，以及结识行业领袖的机会。</p>
+                        </div>
+                        <div class="career-item glass glass-hover">
+                            <span class="eyebrow">Career Mentoring Program</span>
+                            <h3>业界导师计划</h3>
+                            <p>本科生和研究生均可参加导师计划，配对适合的导师并接受一对一指导，早日开启职业生涯。联系邮箱：<a href="mailto:mentoring@ZAFA.ac.cn">mentoring@ZAFA.ac.cn</a></p>
+                        </div>
+                        <div class="career-item glass glass-hover">
+                            <span class="eyebrow">ZAFA CareerHub</span>
+                            <h3>就业指导服务</h3>
+                            <p>就业中心协助学生寻找工作、实习机会或管培生职位；校园就业（Jobs on Campus）项目提供校内工作机会。</p>
+                        </div>
+                        <div class="career-item glass glass-hover">
+                            <span class="eyebrow">Job Shop &amp; Activator</span>
+                            <h3>毕业工作指导与创业辅助</h3>
+                            <p>Job Shop 提供职业管理技巧培训及课程；Activator 创业辅助计划发掘学生的创业才能。联系邮箱：<a href="mailto:activator@ZAFA.ac.cn">activator@ZAFA.ac.cn</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 来源：课程指南第24页 招生办公室联系方式 -->
+        <section id="downloads" class="block">
+            <div class="wrap">
+                <div class="flex flex-wrap lg:flex-nowrap gap-6">
+                    <div class="w-full lg:w-3/5">
+                        <div class="glass card h-full">
+                            <span class="eyebrow">Downloads</span>
+                            <h2 class="section-title mt-2 mb-5">招生资料下载</h2>
+                            <div class="download">
+                                <div>
+                                    <h3>枝江美术学院 2022 本科课程指南</h3>
+                                    <p>PDF · 约 6.2 MB · 含校长寄语、校园介绍、就业与行业合作、合作办学申请导引、高考与艺考招生简章、各学院招生信息</p>
+                                </div>
+                                <a class="btn btn-primary" href="../枝江美术学院2022本科课程指南ZAFA_Bachelor_Course_Guide_2022_CN.pdf" target="_blank" rel="noopener">下载 PDF</a>
+                            </div>
+                            <div class="download mt-4">
+                                <div>
+                                    <h3>本科课程指南 · 腾讯文档在线版</h3>
+                                    <p>适合手机端直接阅读，无需下载</p>
+                                </div>
+                                <a class="btn btn-ghost" href="https://docs.qq.com/pdf/DQ1hqT2JPWVNlR3pa" target="_blank" rel="noopener">在线阅读</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-2/5">
+                        <div class="glass card h-full contact-lines">
+                            <span class="eyebrow">Admission Office</span>
+                            <h2 class="section-title mt-2 mb-4">招生办公室</h2>
+                            <p><b>地址</b><br>枝江市齐海区学园路 010 号佑秉楼 3 楼招生办公室</p>
+                            <p class="mt-3"><b>邮箱</b><br><a class="doc-link" href="mailto:Admission@ZAFA.ac.cn">Admission@ZAFA.ac.cn</a></p>
+                            <div class="divider"></div>
+                            <p><b>枝江城区校区</b><br>枝江市益阁珲区阳拓东路 258 号<br>Citycampus@ZAFA.ac.cn · 0110-63242580</p>
+                            <p class="mt-3"><b>枝江大学城校区</b><br>枝江市齐海区学园路 010 号<br>Unidccampus@ZAFA.ac.cn · 0110-63260100</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap">
+            <div class="glass card">
+                <div class="flex flex-wrap items-center justify-between gap-4">
+                    <a href="../" class="brand">
+                        <img src="../ZAFALOGO.png" alt="ZAFA Logo" />
+                        <span class="brand-name">枝江美术学院<br>Zhijiang Academy of Fine Arts</span>
+                    </a>
+                    <a href="../" class="btn btn-ghost">返回学院首页</a>
+                </div>
+                <div class="divider"></div>
+                <div class="footer-bottom">
+                    <p>Copyleft (ɔ) 2022 Zhijiang Academy of Fine Arts. Since 2021</p>
+                    <p>声明：本院校为架空元宇宙的枝江高校，在现实生活中并不存在，大家笑一下就好</p>
+                    <p class="mt-1">本页招生与就业信息整理自《枝江美术学院 2022 本科课程指南》。</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function togglenav() {
+            var el = document.getElementById('mobi-nav');
+            el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+        }
+        document.querySelectorAll('#mobi-nav a').forEach(function (a) {
+            a.addEventListener('click', function () {
+                document.getElementById('mobi-nav').style.display = 'none';
+            });
+        });
+    </script>
+</body>
+
+</html>
